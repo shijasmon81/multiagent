@@ -1,0 +1,6 @@
+anthropic>=0.40.0
+python-dotenv>=1.0.0
+rich>=13.0.0
+python-gitlab>=4.0.0
+slack_sdk>=3.27.0
+mcp>=1.0.0
